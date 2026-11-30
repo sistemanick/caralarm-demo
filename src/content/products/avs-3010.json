@@ -1,0 +1,16 @@
+{
+  "brand": "AVS",
+  "model": "3010",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 399,
+  "fit": "fitted",
+  "blurb": "Keyless entry plus door, bonnet and boot cover at an entry price.",
+  "img": "/assets/img/products/avs-3010.jpg",
+  "stars": 0,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "shock": "Optional",
+  "glass": "Optional",
+  "siren": "Standard"
+}

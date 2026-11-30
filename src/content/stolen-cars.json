@@ -1,0 +1,17 @@
+{
+  "intro": "The ten most stolen cars in New Zealand this year. Pick yours to see what we'd fit.",
+  "source": "AMI Insurance claims, 2026 release, as reported by the NZ Herald. Plenty of other cars are stolen too, or broken into for what's inside.",
+  "defaultAdvice": "We can fit an alarm with immobiliser, GPS tracking, or both. Tell us the year and model and we'll tell you what suits it. Advice is free.",
+  "cars": [
+    { "plate": "AQUA", "car": "Toyota Aqua", "short": "Aqua", "advice": "Still number one. They are easy to get into, usually through the glass, and easy to start. We fit a 3 star immobiliser kit with two remote tags for $414 incl GST, or an insurance-approved alarm with immobiliser and glass sensor that won't upset the car's electrics. We do these all the time." },
+    { "plate": "COROLLA", "car": "Toyota Corolla", "short": "Corolla", "advice": "For CanBus Corollas from 2009–10 we have an alarm made for Toyota that runs off your factory remote. For other years, tell us the model and we'll tell you what suits it." },
+    { "plate": "TIIDA", "car": "Nissan Tiida", "short": "Tiida" },
+    { "plate": "DEMIO", "car": "Mazda Demio", "short": "Demio" },
+    { "plate": "VITZ", "car": "Toyota Vitz", "short": "Vitz" },
+    { "plate": "HILUX", "car": "Toyota Hilux", "short": "Hilux", "advice": "Work vehicles get hit for the tools as much as the truck. Ask about our alarm packages with a movement detector in the rear, and GPS tracking for one ute or a whole fleet." },
+    { "plate": "IMPREZA", "car": "Subaru Impreza", "short": "Impreza", "advice": "We fitted alarms to Imprezas for Subaru before they reached the dealers. Subarus are a car we recommend GPS tracking for as well." },
+    { "plate": "ATENZA", "car": "Mazda Atenza", "short": "Atenza" },
+    { "plate": "MARK X", "car": "Toyota Mark X", "short": "Mark X" },
+    { "plate": "AXELA", "car": "Mazda Axela", "short": "Axela" }
+  ]
+}

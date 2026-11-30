@@ -1,0 +1,15 @@
+{
+  "brand": "Cyclops / Dynatron",
+  "model": "D7800",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 695,
+  "fit": "fitted",
+  "blurb": "The five star version of the D7600.",
+  "img": "/assets/img/products/d7800.jpg",
+  "stars": 5,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

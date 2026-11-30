@@ -1,0 +1,15 @@
+{
+  "brand": "Mongoose",
+  "model": "MAP70GNZ CanBus",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 679,
+  "fit": "fitted",
+  "blurb": "Talks to newer cars through CanBus. Lock the doors as normal and it arms.",
+  "img": "/assets/img/products/map70gnz.jpg",
+  "stars": 0,
+  "v": "12V",
+  "factory": true,
+  "imm": 1,
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

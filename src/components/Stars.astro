@@ -1,0 +1,12 @@
+---
+// Yellow star label, as on the insurance rating stickers. Built into the HTML, so it needs no JavaScript.
+interface Props {
+  n: number;
+}
+const { n } = Astro.props;
+---
+{n ? (
+  <span class="star-label" role="img" aria-label={`Rated ${n} star`}><span class="stars" aria-hidden="true">{'★'.repeat(n)}<i>{'★'.repeat(5 - n)}</i></span><b aria-hidden="true">Rated {n} star</b></span>
+) : (
+  <span class="no-label">Not star rated</span>
+)}

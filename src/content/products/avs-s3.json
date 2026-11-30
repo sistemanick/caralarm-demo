@@ -1,0 +1,16 @@
+{
+  "brand": "AVS",
+  "model": "S3",
+  "category": "src/content/categories/immobilisers.json",
+  "price": 249,
+  "from": true,
+  "fit": "unit only, fitting extra",
+  "blurb": "Can be upgraded to a full alarm at any time.",
+  "img": "/assets/img/products/avs-s3.jpg",
+  "stars": 3,
+  "v": "12V",
+  "factory": true,
+  "imm": 3,
+  "shock": "Optional",
+  "glass": "Optional"
+}

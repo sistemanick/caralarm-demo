@@ -1,0 +1,15 @@
+{
+  "brand": "Cyclops / Dynatron",
+  "model": "D7600",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 593,
+  "fit": "fitted",
+  "blurb": "The immobiliser disarms by itself when you turn the key.",
+  "img": "/assets/img/products/d7600.jpg",
+  "stars": 4,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

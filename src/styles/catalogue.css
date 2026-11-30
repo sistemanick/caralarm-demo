@@ -1,0 +1,29 @@
+/* Product and category pages, added for the editor test (30 Nov 2026). site.css is the original stylesheet. */
+
+.crumbs { font-size: .95rem; font-weight: 600; color: #d9dcff; margin-bottom: 14px; }
+.crumbs a { color: #fff; text-underline-offset: 4px; }
+
+/* All products */
+.range { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 20px; }
+.range-card { display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 26px; background: var(--white); border: 1px solid var(--line); border-radius: 6px; text-decoration: none; }
+.range-card:hover { border-color: var(--blue); }
+.range-card h2 { font-size: 1.6rem; color: var(--blue); }
+.range-card p { color: var(--soft); line-height: 1.5; }
+.range-meta { font-weight: 700; margin-top: auto; padding-top: 6px; }
+
+/* A product */
+.product { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 32px 56px; align-items: start; }
+.product-pic { position: relative; min-height: 320px; padding: 32px; display: flex; align-items: center; justify-content: center; background: var(--white); border: 1px solid var(--line); border-radius: 6px; }
+.product-pic img { max-height: 300px; width: auto; mix-blend-mode: multiply; }
+.product-pic .type-tile { font-size: 4rem; font-weight: 800; font-stretch: 118%; font-style: italic; letter-spacing: -.02em; color: var(--blue); }
+.product-info { display: grid; gap: 20px; justify-items: start; }
+.product-info > p { max-width: 62ch; text-wrap: pretty; }
+.product-info .spec { max-width: 480px; }
+.product-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+@media (max-width: 760px) {
+  .product { grid-template-columns: minmax(0, 1fr); }
+  .product-pic { min-height: 220px; padding: 24px; }
+  .product-pic img { max-height: 200px; }
+  .product-actions .btn { flex: 1 1 100%; }
+}

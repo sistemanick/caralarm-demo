@@ -1,0 +1,17 @@
+{
+  "brand": "Cyclops / Dynatron",
+  "model": "D3600",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 446.25,
+  "was": 525,
+  "fit": "fitted",
+  "blurb": "Listens for breaking glass. Two remotes, also sold as the Cyclops P375.",
+  "img": "/assets/img/products/d3600.jpg",
+  "stars": 4,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "shock": "Optional",
+  "glass": "Yes",
+  "siren": "Standard"
+}

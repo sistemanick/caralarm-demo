@@ -1,0 +1,37 @@
+---
+// One product in the finder or on a category page. The data-* values are what the finder's filter script reads.
+import Stars from './Stars.astro';
+import Spec from './Spec.astro';
+import Price from './Price.astro';
+import { fitNote, money, saving, url } from '../lib/format';
+import { productUrl, type Product } from '../lib/content';
+
+interface Props {
+  product: Product;
+}
+const { product: p } = Astro.props;
+const tag = saving(p.price, p.was) ?? p.special;
+const vehicle = p.v === '24V' ? ', 24V' : p.v === 'Motorbike' ? ', motorbike' : '';
+const ask = url('/?about=' + encodeURIComponent(`${p.brand} ${p.model}`) + '#contact');
+---
+<li class="alarm" data-type={p.category.id} data-stars={String(p.stars)} data-v={p.v} data-factory={p.factory ? 'yes' : 'no'}>
+  <div class="alarm-pic">
+    {p.img
+      ? <img src={url(p.img)} alt={`${p.brand} ${p.model} kit`} loading="lazy">
+      : <span class="type-tile" aria-hidden="true">{p.tile}</span>}
+    {tag && <span class="tag">{tag}</span>}
+  </div>
+  <div class="alarm-body">
+    <Stars n={p.stars} />
+    <h3><small>{p.brand} · {p.category.name}{vehicle}</small><a class="card-title" href={productUrl(p)}>{p.model}</a></h3>
+    <p>{p.blurb}</p>
+    <Spec alarm={p} withFactory />
+    <Price price={(p.from ? 'from ' : '') + money(p.price)} was={p.was} note={fitNote(p.fit)} />
+    <a class="text-link" href={ask}>Check it suits my vehicle</a>
+  </div>
+</li>
+
+<style>
+  .card-title { text-decoration: none; }
+  .card-title:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+</style>

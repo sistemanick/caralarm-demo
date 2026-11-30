@@ -1,0 +1,17 @@
+{
+  "brand": "AVS",
+  "model": "A4",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 549,
+  "was": 659,
+  "fit": "fitted",
+  "blurb": "Works with many factory remotes. Two weatherproof remotes supplied.",
+  "img": "/assets/img/products/avs-a4.jpg",
+  "stars": 4,
+  "v": "12V",
+  "factory": true,
+  "imm": 2,
+  "shock": "Yes",
+  "glass": "Optional",
+  "siren": "Battery backup"
+}

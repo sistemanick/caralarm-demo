@@ -1,0 +1,31 @@
+---
+// Specials: /specials/  (built into dist/specials/index.html)
+import Base from '../layouts/Base.astro';
+import Stars from '../components/Stars.astro';
+import Price from '../components/Price.astro';
+import Special from '../components/Special.astro';
+import { business, specials } from '../lib/content';
+import { money, tel } from '../lib/format';
+
+const biz = await business();
+const s = await specials();
+---
+<Base title={`${s.month} specials: Automotive Security Systems`} description="This month's specials on car alarms, immobilisers, GPS tracking and reversing cameras, fitted in Auckland.">
+
+<section class="page-head"><div class="wrap"><h1>{s.month} specials</h1><p class="lede">{s.intro}</p></div></section>
+<section class="band on-light"><div class="wrap">
+  <div class="lead-deal"><div><h2>{s.leadTitle}</h2><p>{s.leadText}</p></div>
+    <div class="lead-prices">{s.lead.map((o) => (
+      <div><Stars n={o.alarm.stars} /><Price price={money(o.alarm.price)} was={o.alarm.was} note={o.note} /></div>
+    ))}</div></div>
+  <div class="section-gap"><div class="head"><h2>Alarms, fitted</h2></div><div class="special-list">
+    {s.alarmDeals.map((d) => <Special {...d} />)}
+  </div></div>
+  <div class="section-gap"><div class="head"><h2>Immobilisers, tracking and cameras</h2></div><div class="special-list">
+    {s.more.map((d) => <Special {...d} />)}
+  </div></div>
+  <div class="small-print"><p>While stocks last. Central locking, door motors and extra sensors cost more and depend on the vehicle. European vehicles may carry a surcharge.</p></div>
+</div></section>
+<section class="cta-strip"><div class="wrap"><div><h2>Book it in</h2><p>{biz.hours[0]} After hours the phone comes through to a mobile, {biz.afterHours}.</p></div><a class="btn btn-yellow" href={tel(biz.phone)}>Call {biz.phone}</a></div></section>
+
+</Base>

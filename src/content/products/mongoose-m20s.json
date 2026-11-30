@@ -1,0 +1,16 @@
+{
+  "brand": "Mongoose",
+  "model": "M20S",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 679,
+  "fit": "fitted",
+  "blurb": "The M20 with a battery backup siren.",
+  "img": "/assets/img/products/m20s.jpg",
+  "stars": 0,
+  "v": "12V",
+  "factory": false,
+  "imm": 1,
+  "shock": "2-stage",
+  "glass": "Optional",
+  "siren": "Battery backup"
+}

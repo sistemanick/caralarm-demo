@@ -1,0 +1,17 @@
+{
+  "brand": "Mongoose",
+  "model": "M80II S",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 549,
+  "was": 649,
+  "fit": "fitted",
+  "blurb": "The M80II without the glass sensor.",
+  "tile": "M80II",
+  "stars": 4,
+  "v": "12V",
+  "factory": true,
+  "imm": 3,
+  "shock": "2-stage",
+  "glass": "No",
+  "siren": "Battery backup"
+}

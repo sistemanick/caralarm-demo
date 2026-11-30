@@ -1,0 +1,13 @@
+{
+  "brand": "Cyclops / Dynatron",
+  "model": "D2200",
+  "category": "src/content/categories/immobilisers.json",
+  "price": 199,
+  "fit": "unit only, fitting extra",
+  "blurb": "Nothing to press. A tag on your key ring lets the engine start.",
+  "img": "/assets/img/products/d2200.jpg",
+  "stars": 3,
+  "v": "12V",
+  "factory": false,
+  "imm": 2
+}

@@ -1,0 +1,14 @@
+{
+  "brand": "Toyota",
+  "model": "TA for Toyota",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 499,
+  "fit": "recommended retail",
+  "blurb": "For CanBus Toyotas from 2009–10: Corolla, Camry, Aurion, Yaris, Prius, RAV4, Prado and more.",
+  "img": "/assets/img/products/toyota-ta.jpg",
+  "stars": 0,
+  "v": "12V",
+  "factory": true,
+  "shock": "Yes",
+  "siren": "Battery backup"
+}

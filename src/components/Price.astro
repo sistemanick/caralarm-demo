@@ -1,0 +1,12 @@
+---
+import { money } from '../lib/format';
+
+interface Props {
+  price: string;
+  was?: number;
+  note: string;
+  save?: string;
+}
+const { price, was, note, save } = Astro.props;
+---
+<div class="price"><strong>{price}</strong>{was !== undefined && <s>{money(was)}</s>}<span>{note}</span>{save && <span><b class="save">{save}</b></span>}</div>

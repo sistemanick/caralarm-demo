@@ -1,0 +1,13 @@
+{
+  "brand": "Mongoose",
+  "model": "MX40",
+  "category": "src/content/categories/immobilisers.json",
+  "price": 449,
+  "fit": "fitted",
+  "blurb": "Arms itself, so the car is protected even if you forget.",
+  "img": "/assets/img/products/mx40.jpg",
+  "stars": 3,
+  "v": "12V",
+  "factory": false,
+  "imm": 2
+}

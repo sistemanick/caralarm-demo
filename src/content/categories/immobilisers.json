@@ -1,0 +1,6 @@
+{
+  "name": "Immobilisers",
+  "intro": "Stops the engine starting. Arms itself when you walk away.",
+  "order": 2,
+  "finder": true
+}

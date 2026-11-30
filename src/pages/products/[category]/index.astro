@@ -1,0 +1,38 @@
+---
+// A category: /products/car-alarms/  One page per file in src/content/categories.
+import Base from '../../../layouts/Base.astro';
+import ProductCard from '../../../components/ProductCard.astro';
+import { business, catalogue, type Category } from '../../../lib/content';
+import { tel, url } from '../../../lib/format';
+import '../../../styles/catalogue.css';
+
+export async function getStaticPaths() {
+  const { categories } = await catalogue();
+  return categories.map((c) => ({ params: { category: c.id }, props: { category: c } }));
+}
+
+interface Props {
+  category: Category;
+}
+const { category: c } = Astro.props;
+const biz = await business();
+const n = c.products.length;
+---
+<Base title={`${c.name}: Automotive Security Systems`} description={c.intro ?? `${c.name}, supplied and fitted in Auckland.`}>
+
+<section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href={url('/products/')}>Products</a></p>
+  <h1>{c.name}</h1>
+  {c.intro && <p class="lede">{c.intro}</p>}
+</div></section>
+<section class="band on-light"><div class="wrap">
+  {n
+    ? <>
+        <p class="count">{n === 1 ? '1 product' : `${n} products, lowest price first`}{c.finder && <>. <a class="text-link" href={url(`/alarms/?type=${c.id}`)}>Compare them in the alarm finder</a></>}</p>
+        <ul class="alarms">{c.products.map((p) => <ProductCard product={p} />)}</ul>
+      </>
+    : <p class="count">There's nothing in this category yet.</p>}
+</div></section>
+<section class="cta-strip"><div class="wrap"><div><h2>Not sure which one?</h2><p>Tell us what you drive and we'll recommend what suits it.</p></div><a class="btn btn-yellow" href={tel(biz.phone)}>Call {biz.phone}</a></div></section>
+
+</Base>

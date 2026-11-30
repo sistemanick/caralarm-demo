@@ -1,0 +1,16 @@
+{
+  "brand": "Mongoose",
+  "model": "M24",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 549,
+  "fit": "fitted",
+  "blurb": "The M20 for 24 volt trucks and motorhomes.",
+  "img": "/assets/img/products/m24.jpg",
+  "stars": 0,
+  "v": "24V",
+  "factory": false,
+  "imm": 1,
+  "shock": "2-stage",
+  "glass": "Optional",
+  "siren": "Standard"
+}

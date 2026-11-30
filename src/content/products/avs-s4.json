@@ -1,0 +1,15 @@
+{
+  "brand": "AVS",
+  "model": "S4",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 699,
+  "fit": "fitted",
+  "blurb": "Three immobilisers, built-in turbo timer, and one remote can run two cars.",
+  "img": "/assets/img/products/avs-s4.jpg",
+  "stars": 4,
+  "v": "12V",
+  "factory": true,
+  "imm": 3,
+  "glass": "Optional",
+  "siren": "Battery backup"
+}

@@ -1,0 +1,16 @@
+{
+  "brand": "Mongoose",
+  "model": "M20",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 499,
+  "fit": "fitted",
+  "blurb": "Covers doors, boot and bonnet. Second immobiliser optional.",
+  "img": "/assets/img/products/m20.jpg",
+  "stars": 0,
+  "v": "12V",
+  "factory": false,
+  "imm": 1,
+  "shock": "2-stage",
+  "glass": "Optional",
+  "siren": "Standard"
+}

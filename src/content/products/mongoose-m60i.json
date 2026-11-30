@@ -1,0 +1,16 @@
+{
+  "brand": "Mongoose",
+  "model": "M60i",
+  "category": "src/content/categories/immobilisers.json",
+  "price": 429,
+  "fit": "fitted",
+  "blurb": "Can be upgraded to a 4 or 5 star alarm later by adding a siren and sensors.",
+  "img": "/assets/img/products/m60i.jpg",
+  "stars": 3,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "shock": "Optional",
+  "glass": "Optional",
+  "siren": "Optional"
+}

@@ -1,0 +1,16 @@
+{
+  "brand": "AVS",
+  "model": "S5 24V",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 899,
+  "fit": "fitted",
+  "blurb": "The five star S5 for 24 volt trucks.",
+  "img": "/assets/img/products/avs-s5.jpg",
+  "stars": 5,
+  "v": "24V",
+  "factory": true,
+  "imm": 2,
+  "shock": "2-stage",
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

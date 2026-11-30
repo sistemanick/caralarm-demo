@@ -1,0 +1,49 @@
+---
+// A product: /products/car-alarms/mongoose-m60g/  One page per file in src/content/products.
+import Base from '../../../layouts/Base.astro';
+import Stars from '../../../components/Stars.astro';
+import Spec from '../../../components/Spec.astro';
+import Price from '../../../components/Price.astro';
+import { business, catalogue, categoryUrl, type Product } from '../../../lib/content';
+import { fitNote, money, saving, tel, url } from '../../../lib/format';
+import '../../../styles/catalogue.css';
+
+export async function getStaticPaths() {
+  const { products } = await catalogue();
+  return products.map((p) => ({ params: { category: p.category.id, product: p.id }, props: { product: p } }));
+}
+
+interface Props {
+  product: Product;
+}
+const { product: p } = Astro.props;
+const biz = await business();
+const name = `${p.brand} ${p.model}`;
+const tag = saving(p.price, p.was) ?? p.special;
+const ask = url('/?about=' + encodeURIComponent(name) + '#contact');
+const suits = { '12V': 'Car or van', '24V': '24V truck', Motorbike: 'Motorbike' }[p.v];
+// The full description is plain text; a blank line starts a new paragraph.
+const paragraphs = (p.description ?? '').split(/\n\s*\n/).map((t) => t.trim()).filter(Boolean);
+---
+<Base title={`${name}: Automotive Security Systems`} description={p.blurb}>
+
+<section class="page-head"><div class="wrap">
+  <p class="crumbs"><a href={url('/products/')}>Products</a> / <a href={categoryUrl(p.category.id)}>{p.category.name}</a></p>
+  <h1>{name}</h1>
+  <p class="lede">{p.blurb}</p>
+</div></section>
+<section class="band on-light"><div class="wrap product">
+  <div class="product-pic">
+    {p.img ? <img src={url(p.img)} alt={`${name} kit`}> : <span class="type-tile" aria-hidden="true">{p.tile}</span>}
+    {tag && <span class="tag">{tag}</span>}
+  </div>
+  <div class="product-info">
+    <Stars n={p.stars} />
+    <Price price={(p.from ? 'from ' : '') + money(p.price)} was={p.was} note={fitNote(p.fit)} />
+    {paragraphs.map((t) => <p>{t}</p>)}
+    <Spec alarm={p} withFactory suits={suits} />
+    <div class="product-actions"><a class="btn btn-blue" href={ask}>Check it suits my vehicle</a><a class="btn btn-yellow" href={tel(biz.phone)}>Call {biz.phone}</a></div>
+  </div>
+</div></section>
+
+</Base>

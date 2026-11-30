@@ -1,0 +1,26 @@
+---
+import Stars from './Stars.astro';
+import Price from './Price.astro';
+import { url } from '../lib/format';
+
+interface Props {
+  title: string;
+  text: string;
+  price: string;
+  was?: number;
+  note: string;
+  stars: number;
+  save?: string;
+  photo?: string;
+  plate?: string;
+  anchor?: string;
+}
+const { title, text, price, was, note, stars, save, photo, plate, anchor } = Astro.props;
+---
+<article class="special" id={anchor}>
+  {plate
+    ? <span class="plate" aria-hidden="true">{plate}</span>
+    : photo && <img src={url(photo)} alt="" loading="lazy">}
+  <div class="special-copy">{stars > 0 && <Stars n={stars} />}<h3>{title}</h3><p>{text}</p></div>
+  <Price price={price} was={was} note={note} save={save} />
+</article>

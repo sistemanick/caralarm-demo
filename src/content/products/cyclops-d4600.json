@@ -1,0 +1,15 @@
+{
+  "brand": "Cyclops / Dynatron",
+  "model": "D4600",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 500,
+  "fit": "fitted",
+  "blurb": "Upgrades your factory remote. Three-year warranty.",
+  "img": "/assets/img/products/d4600.jpg",
+  "stars": 4,
+  "v": "12V",
+  "factory": true,
+  "imm": 2,
+  "glass": "Yes",
+  "siren": "Standard"
+}

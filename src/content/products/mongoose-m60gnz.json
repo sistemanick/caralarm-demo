@@ -1,0 +1,17 @@
+{
+  "brand": "Mongoose",
+  "model": "M60GNZ",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 506,
+  "fit": "fitted",
+  "blurb": "The M60G without the shock sensor.",
+  "img": "/assets/img/products/m60g.jpg",
+  "special": "Limited stock",
+  "stars": 5,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "shock": "No",
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

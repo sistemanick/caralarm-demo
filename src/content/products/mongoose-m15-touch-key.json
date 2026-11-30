@@ -1,0 +1,13 @@
+{
+  "brand": "Mongoose",
+  "model": "M15 touch key",
+  "category": "src/content/categories/immobilisers.json",
+  "price": 299,
+  "fit": "fitted",
+  "blurb": "Arms itself 30 seconds after you turn the key off. Touch the tag to the dash to start.",
+  "img": "/assets/img/products/m15.jpg",
+  "stars": 3,
+  "v": "12V",
+  "factory": false,
+  "imm": 2
+}

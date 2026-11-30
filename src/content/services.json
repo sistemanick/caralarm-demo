@@ -1,0 +1,12 @@
+[
+  { "name": "Car alarms", "text": "Mongoose, AVS, Cyclops, Dynatron and Steal Shield, from basic cover to 5 star.", "price": "from $399", "note": "fitted", "link": "/alarms/?type=car-alarms" },
+  { "name": "Immobilisers", "text": "Stops the engine starting. Arms itself when you walk away.", "price": "from $299", "note": "fitted", "link": "/alarms/?type=immobilisers" },
+  { "name": "GPS trackers", "text": "Single cars and fleets. Some units have no monthly charge.", "price": "from $199", "note": "plus fitting", "link": "/specials/#gps" },
+  { "name": "Work vans and utes", "text": "Basic alarm, with a movement detector available for the tools in the back.", "price": "from $499", "note": "fitted", "link": "/specials/#vans" },
+  { "name": "Reversing cameras", "text": "Camera with a colour mirror monitor and distance lines.", "price": "from $440", "note": "fitted at our workshop", "link": "/specials/#cameras" },
+  { "name": "Reversing sensors", "text": "Bumper sensors with a dash display. Colour matching available.", "price": "from $459", "note": "fitted" },
+  { "name": "Trucks and motorhomes", "text": "24 volt alarms, commercial cameras, sensors and beacon lights.", "price": "from $549", "note": "alarm, fitted", "link": "/alarms/?v=24V" },
+  { "name": "Motorbikes", "text": "4 star alarm and immobiliser for bikes, scooters and quads.", "price": "$499", "note": "can vary by bike", "link": "/alarms/?v=Motorbike" },
+  { "name": "Dash cams", "text": "Front only, or front and rear. We fit Uber vehicles too.", "price": "Call us" },
+  { "name": "Boats", "text": "Heat and movement sensors, extra sirens, text alerts and GPS.", "price": "Call us" }
+]

@@ -1,0 +1,13 @@
+{
+  "brand": "Mongoose",
+  "model": "M80i",
+  "category": "src/content/categories/immobilisers.json",
+  "price": 509,
+  "fit": "fitted",
+  "blurb": "Three separate engine cuts, two remotes and a five-year warranty.",
+  "img": "/assets/img/products/m80i.jpg",
+  "stars": 3,
+  "v": "12V",
+  "factory": false,
+  "imm": 3
+}

@@ -1,0 +1,28 @@
+---
+// All products: /products/  Every category, in the order set in the editor.
+import Base from '../../layouts/Base.astro';
+import { business, catalogue, categoryUrl } from '../../lib/content';
+import { money, tel, url } from '../../lib/format';
+import '../../styles/catalogue.css';
+
+const biz = await business();
+const { categories } = await catalogue();
+const count = (n: number) => (n === 1 ? '1 product' : `${n} products`);
+---
+<Base title="Our products: Automotive Security Systems" description="Car alarms, immobilisers and more, supplied and fitted in Auckland.">
+
+<section class="page-head"><div class="wrap"><h1>Our products</h1><p class="lede">Everything we supply and fit. Not sure what suits your vehicle? Call <a href={tel(biz.phone)}>{biz.phone}</a>.</p></div></section>
+<section class="band on-light"><div class="wrap">
+  <ul class="range">
+    {categories.map((c) => (
+      <li><a class="range-card" href={categoryUrl(c.id)}>
+        <h2>{c.name}</h2>
+        {c.intro && <p>{c.intro}</p>}
+        <span class="range-meta">{c.products.length ? `${count(c.products.length)}, from ${money(Math.min(...c.products.map((p) => p.price)))}` : 'Nothing here yet'}</span>
+      </a></li>
+    ))}
+  </ul>
+  {categories.some((c) => c.finder) && <p class="after-row"><a class="text-link" href={url('/alarms/')}>Compare alarms and immobilisers in the finder</a></p>}
+</div></section>
+
+</Base>

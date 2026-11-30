@@ -1,0 +1,14 @@
+{
+  "brand": "Steal Shield",
+  "model": "SS440/i",
+  "category": "src/content/categories/immobilisers.json",
+  "price": 460,
+  "fit": "fitted",
+  "blurb": "Two code-hopping remotes and a 36-month warranty.",
+  "tile": "SS440/i",
+  "stars": 3,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "siren": "Optional"
+}

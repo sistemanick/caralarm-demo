@@ -1,0 +1,15 @@
+{
+  "brand": "Mongoose",
+  "model": "MAP70R2 CanBus",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 699,
+  "fit": "fitted",
+  "blurb": "CanBus alarm with ultrasonic sensors that watch the cabin.",
+  "img": "/assets/img/products/map70r2.jpg",
+  "stars": 0,
+  "v": "12V",
+  "factory": true,
+  "imm": 1,
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

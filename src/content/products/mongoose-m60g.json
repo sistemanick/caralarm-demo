@@ -1,0 +1,17 @@
+{
+  "brand": "Mongoose",
+  "model": "M60G",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 594.14,
+  "was": 699,
+  "fit": "fitted",
+  "blurb": "Two new three-button remotes and a three-year warranty.",
+  "img": "/assets/img/products/m60g.jpg",
+  "stars": 5,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "shock": "2-stage",
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

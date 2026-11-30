@@ -1,0 +1,15 @@
+{
+  "brand": "Mongoose",
+  "model": "MCA500 Striker",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 499,
+  "fit": "price can vary by bike",
+  "blurb": "For motorbikes, scooters and quads. Remote engine start optional.",
+  "img": "/assets/img/products/mca500.jpg",
+  "stars": 4,
+  "v": "Motorbike",
+  "factory": false,
+  "imm": 1,
+  "shock": "8-level",
+  "siren": "Standard"
+}

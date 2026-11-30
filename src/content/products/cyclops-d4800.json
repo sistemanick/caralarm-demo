@@ -1,0 +1,15 @@
+{
+  "brand": "Cyclops / Dynatron",
+  "model": "D4800",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 600,
+  "fit": "fitted",
+  "blurb": "Five star cover using your factory remote. Three-year warranty.",
+  "img": "/assets/img/products/d4800.jpg",
+  "stars": 5,
+  "v": "12V",
+  "factory": true,
+  "imm": 2,
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

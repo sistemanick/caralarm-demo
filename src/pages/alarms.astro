@@ -1,0 +1,81 @@
+---
+// Alarm finder: /alarms/  (built into dist/alarms/index.html)
+// Every card is in the HTML already; the script only hides the ones that don't match the filters.
+import Base from '../layouts/Base.astro';
+import ProductCard from '../components/ProductCard.astro';
+import { business, catalogue } from '../lib/content';
+import { tel } from '../lib/format';
+
+const biz = await business();
+// The finder shows the categories marked "Show in the alarm finder", and its Type filter lists them.
+const { categories, products } = await catalogue();
+const inFinder = categories.filter((c) => c.finder);
+const list = products.filter((p) => inFinder.some((c) => c.id === p.category.id));
+const filters = [
+  { name: 'type', legend: 'Type', options: [['all', 'All'], ...inFinder.map((c) => [c.id, c.name])] },
+  { name: 'stars', legend: 'Stars', options: [['all', 'Any'], ['3', '3'], ['4', '4'], ['5', '5']] },
+  { name: 'v', legend: 'Vehicle', options: [['all', 'Any'], ['12V', 'Car or van'], ['24V', '24V truck'], ['Motorbike', 'Motorbike']] },
+];
+---
+<Base title="Car alarms and immobilisers: Automotive Security Systems" description="Compare Mongoose, AVS, Cyclops, Dynatron and Steal Shield alarms and immobilisers, with fitted prices.">
+
+<section class="page-head"><div class="wrap"><h1>Find the right alarm</h1><p class="lede">Compare the systems we fit. Not sure? Call <a href={tel(biz.phone)}>{biz.phone}</a> and we'll tell you what suits your vehicle.</p></div></section>
+<form class="finder on-light" id="finder" aria-label="Filter alarms"><div class="wrap">
+  {filters.map((f) => (
+    <fieldset class="seg"><legend>{f.legend}</legend>{f.options.map(([value, text], i) => (
+      <label><input type="radio" name={f.name} value={value} id={`${f.name}-${value}`} checked={i === 0}><span>{text}</span></label>
+    ))}</fieldset>
+  ))}
+  <label class="check"><input type="checkbox" name="factory" id="factory" value="1">Uses my factory remote</label>
+</div></form>
+<section class="band on-light finder-results"><div class="wrap">
+  <p class="count" id="count" aria-live="polite">{list.length} systems, lowest price first</p>
+  <ul class="alarms" id="alarms">
+    {list.map((p) => <ProductCard product={p} />)}
+  </ul>
+  <p class="none" id="none" hidden>Nothing matches all of those. Change a filter, or call us on {biz.phone}. We can usually add sensors to a system to suit.</p>
+  <div class="small-print"><p>Central locking, door motors and extra sensors cost more and depend on the vehicle. European vehicles may carry a surcharge.</p><p>An alarm is a strong deterrent, but it can't stop a smash and grab if your gear is left on show.</p></div>
+</div></section>
+<section class="cta-strip"><div class="wrap"><div><h2>We come to you</h2><p>{biz.mobileService} Or bring it to our North Shore workshop.</p></div><a class="btn btn-yellow" href={tel(biz.phone)}>Call {biz.phone}</a></div></section>
+
+</Base>
+
+<style is:global>
+  .alarm[hidden] { display: none; }
+</style>
+
+<script>
+  const controls = document.getElementById('finder') as HTMLFormElement;
+  const cards = Array.from(document.querySelectorAll<HTMLLIElement>('#alarms > li'));
+  const count = document.getElementById('count')!;
+  const none = document.getElementById('none')!;
+
+  // Links such as /alarms/?stars=5 arrive with a filter already chosen.
+  const preset = new URLSearchParams(location.search);
+  for (const key of ['type', 'stars', 'v']) {
+    const value = preset.get(key);
+    const input = value ? controls.querySelector<HTMLInputElement>(`[name="${key}"][value="${CSS.escape(value)}"]`) : null;
+    if (input) input.checked = true;
+  }
+
+  function render() {
+    const f = new FormData(controls);
+    let shown = 0;
+    for (const li of cards) {
+      const d = li.dataset;
+      const match =
+        (f.get('type') === 'all' || d.type === f.get('type')) &&
+        (f.get('stars') === 'all' || d.stars === f.get('stars')) &&
+        (f.get('v') === 'all' || d.v === f.get('v')) &&
+        (!f.get('factory') || d.factory === 'yes');
+      li.hidden = !match;
+      if (match) shown++;
+    }
+    count.textContent = shown === 1 ? '1 system' : `${shown} systems, lowest price first`;
+    none.hidden = shown > 0;
+  }
+
+  controls.addEventListener('change', render);
+  controls.addEventListener('submit', (e) => e.preventDefault());
+  render();
+</script>

@@ -1,0 +1,17 @@
+{
+  "brand": "Mongoose",
+  "model": "M80II G",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 599,
+  "was": 699,
+  "fit": "fitted",
+  "blurb": "The latest Mongoose. Upgrades the remote you already have into a full alarm.",
+  "tile": "M80II",
+  "stars": 5,
+  "v": "12V",
+  "factory": true,
+  "imm": 3,
+  "shock": "2-stage",
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

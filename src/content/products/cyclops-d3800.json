@@ -1,0 +1,15 @@
+{
+  "brand": "Cyclops / Dynatron",
+  "model": "D3800",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 608,
+  "fit": "fitted",
+  "blurb": "The five star version of the D3600.",
+  "img": "/assets/img/products/d3800.jpg",
+  "stars": 5,
+  "v": "12V",
+  "factory": false,
+  "imm": 2,
+  "shock": "Optional",
+  "glass": "Yes"
+}

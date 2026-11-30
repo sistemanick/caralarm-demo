@@ -1,0 +1,26 @@
+{
+  "month": "November",
+  "intro": "Christmas is close, so book early. Mention the website when you call to get these prices.",
+  "lead": {
+    "title": "Mongoose M80II",
+    "text": "The latest Mongoose. It upgrades the factory remote you already carry into a full alarm with triple immobilisers, battery backup siren, two-stage shock sensor and PIN override. Three-year warranty. Call and we'll check it suits your vehicle.",
+    "options": [
+      { "alarm": "mongoose-m80ii-g", "note": "M80II G with glass sensor, fitted, incl GST", "onHomePage": true },
+      { "alarm": "mongoose-m80ii-s", "note": "M80II S, fitted, incl GST" }
+    ]
+  },
+  "alarms": [
+    { "alarm": "avs-s5", "text": "Triple immobilisers, glass and shock sensors, battery backup siren, and a tilt sensor for your wheels.", "onHomePage": true },
+    { "alarm": "mongoose-m60g", "text": "Glass sensor, two immobilisers, battery backup siren and two new three-button remotes. Three-year warranty.", "saveLabel": "Save 15%" },
+    { "alarm": "avs-a4", "text": "Shock sensor, two immobilisers and a battery backup siren." },
+    { "alarm": "mongoose-m60gnz", "text": "The M60G without the shock sensor. Limited stock." },
+    { "alarm": "cyclops-d3600", "title": "Dynatron D3600 or Cyclops P375", "text": "Glass sensor, two immobilisers, siren and two remotes. In stock, with a one-year warranty.", "onHomePage": true }
+  ],
+  "more": [
+    { "title": "Toyota Aqua immobiliser", "plate": "AQUA", "stars": 3, "text": "For the most stolen car in the country. 3 star immobiliser kit with two remote tags.", "price": 414, "note": "Fitted, incl GST" },
+    { "title": "Builders, plumbers and electricians", "photo": "/assets/img/products/m20.jpg", "text": "Vans are being targeted for tools. Basic alarm for work vehicles, with a movement detector available for the load area. One-offs or fleets. Not suitable for all vehicles.", "price": 499, "from": true, "note": "Fitted, incl GST", "anchor": "vans" },
+    { "title": "GPS tracking", "photo": "/assets/img/products/gps.jpg", "text": "Real-time location, speed and geo-fence alerts, and remote immobilising, on your phone. Prepaid units have no monthly charge. Recommended for high-risk cars and anything carrying tools or goods.", "price": 199, "from": true, "note": "Unit price incl GST, fitting extra", "anchor": "gps" },
+    { "title": "Reversing camera with mirror monitor", "photo": "/assets/img/products/lcd600m.jpg", "text": "170° camera and a colour mirror monitor with distance lines. Parallel parking gets easier too.", "price": 440, "from": true, "note": "Fitted at our workshop, incl GST", "anchor": "cameras" },
+    { "title": "Steal Shield SS450, unit only", "photo": "/assets/img/products/ss451.jpg", "text": "Doors, boot, bonnet and shock sensor, two remotes, siren. Only available from us in New Zealand. Add a battery backup siren for $34.50.", "price": 103.5, "note": "Not fitted, incl GST" }
+  ]
+}

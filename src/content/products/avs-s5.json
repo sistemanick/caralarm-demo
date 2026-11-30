@@ -1,0 +1,17 @@
+{
+  "brand": "AVS",
+  "model": "S5",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 699,
+  "was": 799,
+  "fit": "fitted",
+  "blurb": "Includes a tilt sensor, so it knows when someone jacks the car up for its wheels.",
+  "img": "/assets/img/products/avs-s5.jpg",
+  "stars": 5,
+  "v": "12V",
+  "factory": true,
+  "imm": 3,
+  "shock": "2-stage",
+  "glass": "Yes",
+  "siren": "Battery backup"
+}

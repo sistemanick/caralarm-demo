@@ -1,0 +1,15 @@
+{
+  "brand": "Steal Shield",
+  "model": "SS451/A",
+  "category": "src/content/categories/car-alarms.json",
+  "price": 399,
+  "fit": "fitted",
+  "blurb": "Basic cover for doors, boot and bonnet with two remotes.",
+  "img": "/assets/img/products/ss451.jpg",
+  "stars": 0,
+  "v": "12V",
+  "factory": false,
+  "imm": 1,
+  "shock": "Single stage",
+  "siren": "Standard"
+}

@@ -1,0 +1,172 @@
+# Pages CMS (https://pagescms.org): the editor for products and categories.
+# Each product and category is one JSON file. The build checks every file against the rules in
+# src/content.config.ts, and a save goes live once GitHub has built and uploaded the site
+# (.github/workflows/publish.yml), about a minute later.
+
+media:
+  - name: photos
+    label: Product photos
+    input: public/assets/img/products
+    output: /assets/img/products
+    categories: [image]
+    rename: safe
+
+content:
+  - name: products
+    label: Products
+    type: collection
+    path: src/content/products
+    filename: '{fields.brand}-{fields.model}.json'
+    # A product's file name is its page address, and specials.json points at products by file name.
+    operations:
+      rename: false
+    view:
+      fields: [model, brand, price]
+      primary: model
+      sort: [brand, model, price]
+      search: [brand, model]
+      default:
+        sort: brand
+        order: asc
+    fields:
+      - name: brand
+        label: Brand
+        type: string
+        required: true
+      - name: model
+        label: Model
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: reference
+        required: true
+        options:
+          collection: categories
+          label: '{fields.name}'
+          search: name
+      - name: price
+        label: Price ($)
+        type: number
+        required: true
+        options:
+          min: 0
+      - name: was
+        label: Old price ($)
+        description: Shown crossed out next to the price. Leave it empty if there's no old price.
+        type: number
+        options:
+          min: 0
+      - name: from
+        label: Show "from" before the price
+        type: boolean
+      - name: fit
+        label: The price is
+        type: select
+        required: true
+        default: fitted
+        options:
+          values:
+            - value: fitted
+              label: Fitted
+            - value: unit only, fitting extra
+              label: Unit only, fitting extra
+            - value: recommended retail
+              label: Recommended retail
+            - value: price can vary by bike
+              label: Price can vary by bike
+      - name: blurb
+        label: Short description
+        description: One sentence for the product cards, up to 110 characters.
+        type: text
+        required: true
+        options:
+          maxlength: 110
+      - name: description
+        label: Full description
+        description: Shown on the product's own page. Leave a blank line between paragraphs.
+        type: text
+      - name: img
+        label: Photo
+        type: image
+      - name: tile
+        label: Text instead of a photo
+        description: A short label shown where the photo would be, such as M80II. Used only when there's no photo.
+        type: string
+      - name: special
+        label: Tag
+        description: A red tag on the photo, such as Limited stock. "Save $..." is added by itself when there's an old price.
+        type: string
+      - name: stars
+        label: Star rating
+        description: 3, 4 or 5 under the insurance standards, or 0 if it isn't rated.
+        type: number
+        default: 0
+        options:
+          min: 0
+          max: 5
+      - name: v
+        label: Suits
+        type: select
+        default: 12V
+        options:
+          values:
+            - value: 12V
+              label: Car or van (12V)
+            - value: 24V
+              label: Truck (24V)
+            - value: Motorbike
+              label: Motorbike
+      - name: factory
+        label: Uses the factory remote
+        type: boolean
+      - name: imm
+        label: Immobilisers
+        description: How many. Leave it empty if there are none.
+        type: number
+        options:
+          min: 1
+          max: 5
+      - name: shock
+        label: Shock sensor
+        type: string
+      - name: glass
+        label: Glass sensor
+        type: string
+      - name: siren
+        label: Siren
+        type: string
+
+  - name: categories
+    label: Categories
+    type: collection
+    path: src/content/categories
+    filename: '{fields.name}.json'
+    # A category's file name is its page address, and products point at categories by file.
+    operations:
+      rename: false
+    view:
+      fields: [name, order, finder]
+      primary: name
+      sort: [order, name]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: intro
+        label: Introduction
+        description: A sentence or two at the top of the category's page.
+        type: text
+      - name: order
+        label: Position
+        description: Lower numbers come first in lists.
+        type: number
+        default: 10
+      - name: finder
+        label: Show in the alarm finder
+        description: Tick for alarms and immobilisers, so they can be compared with the finder's filters.
+        type: boolean
