@@ -1,8 +1,9 @@
 {
-  "brand": "AVS",
+  "brand": "AVS1",
   "model": "3010+",
   "category": "src/content/categories/car-alarms.json",
   "price": 449,
+  "from": false,
   "fit": "fitted",
   "blurb": "The 3010 with a two-stage shock sensor and a battery backup siren.",
   "img": "/assets/img/products/avs-3010.jpg",
